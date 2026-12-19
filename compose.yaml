@@ -1,0 +1,9 @@
+services:
+  mongodb:
+    image: monogodb:1.0.0
+    build: ./mongodb
+    container_name: monogodb
+networks:
+  default:
+    driver: bridge
+    name: roboshop
