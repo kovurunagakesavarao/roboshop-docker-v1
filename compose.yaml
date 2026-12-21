@@ -3,6 +3,10 @@ services:
     image: monogodb:1.0.0
     build: ./mongodb
     container_name: monogodb
+  catalogue:
+    image: catalogue:1.0.0
+    build: ./catalogue
+    container_name: catalogue
 networks:
   default:
     driver: bridge
