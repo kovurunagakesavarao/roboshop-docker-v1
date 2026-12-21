@@ -1,5 +1,5 @@
 FROM node:24.24
-USER roboshop
+# USER roboshop
 WORKDIR /app
 COPY server.js ./
 COPY package.json ./
