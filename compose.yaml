@@ -9,6 +9,16 @@ services:
     container_name: catalogue
     depends_on:
       - mongodb
+  redis:
+    image: redis:7.4.12
+    container_name: redis
+  user:
+    image: user:1.0.0
+    container_name: user
+    build: ./user
+    depends_on:
+      - monodb
+      - redis  
 networks:
   default:
     driver: bridge
