@@ -17,7 +17,7 @@ services:
     container_name: user
     build: ./user
     depends_on:
-      - monodb
+      - mongodb
       - redis  
 networks:
   default:
