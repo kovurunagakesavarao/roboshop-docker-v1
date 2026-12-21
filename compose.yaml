@@ -7,6 +7,9 @@ services:
     image: catalogue:1.0.0
     build: ./catalogue
     container_name: catalogue
+    depends_on:
+      mongodb: 
+        condition: service_healthy
 networks:
   default:
     driver: bridge
