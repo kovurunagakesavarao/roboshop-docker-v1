@@ -19,6 +19,14 @@ services:
     depends_on:
       - mongodb
       - redis  
+  cart:
+    image: cart:1.0.0
+    build: ./cart
+    container_name: cart
+    environment:
+      REDIS_HOST: "redis"
+      CATALOGUE_HOST: "catalogue"
+      CATALOGUE_PORT: "8080"    
 networks:
   default:
     driver: bridge
