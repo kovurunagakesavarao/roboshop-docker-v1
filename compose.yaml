@@ -4,7 +4,7 @@ services:
     build: ./mongodb
     container_name: monogodb
     volumes:
-      - mongodb:/data/db
+      - mongodb-data:/data/db
   catalogue:
     image: catalogue:1.0.0
     build: ./catalogue
