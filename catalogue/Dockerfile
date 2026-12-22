@@ -1,4 +1,5 @@
-FROM node:24.24
+FROM node:24.24.0-alpine3.25
+#24.24
 # USER roboshop
 WORKDIR /app
 COPY server.js ./

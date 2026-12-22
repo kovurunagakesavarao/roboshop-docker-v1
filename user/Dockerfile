@@ -1,4 +1,5 @@
-FROM node:24.24
+FROM node:24.24.0-alpine3.25
+#24.24
 WORKDIR /app
 COPY package.json ./
 COPY server.js ./
