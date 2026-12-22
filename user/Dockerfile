@@ -7,7 +7,7 @@ FROM node:24.24.0-alpine3.25
 WORKDIR /app
 RUN addgroup -S roboshop && \
     adduser -S roboshop -G roboshop && \
-    chown -R roboshop:roboshop 
+    chown -R roboshop:roboshop /app
 user roboshop    
 COPY --from=builder /app /app
 EXPOSE 8080
