@@ -14,7 +14,7 @@ RUN addgroup -S roboshop && adduser -S roboshop -G roboshop && \
     chown -R roboshop:roboshop /app
 
 # Copy and rename the JAR with proper ownership in one step
-COPY --from=builder --chown=roboshop:roboshop /app/target/shipping.jar shipping.jar
+COPY --from=builder --chown=roboshop:roboshop /app/shipping.jar shipping.jar
 
 USER roboshop
 CMD ["java", "-jar", "shipping.jar"]
