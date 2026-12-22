@@ -11,6 +11,8 @@ services:
     container_name: catalogue
     depends_on:
       - mongodb
+    environment:
+      MONGO_URL: "mongodb://mongodb:27017/catalogue"
   redis:
     image: redis:7.4.12
     container_name: redis
@@ -23,6 +25,9 @@ services:
     depends_on:
       - mongodb
       - redis  
+    environment:
+      REDIS_URL: "redis://redis:6379" 
+      MONGO_URL: "mongodb://mongodb:27017/users"  
   cart:
     image: cart:1.0.0
     build: ./cart
